@@ -453,7 +453,7 @@ Teerthanker Mahaveer University (TMU), Moradabad
 
 
 
-https://github.com/mohdaman0143/Retail-Sales-Forecasting-AI
+https://github.com/armanhabibi0143/Retail-Sales-Forecasting-AI
 
 
 
